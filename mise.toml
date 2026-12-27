@@ -1,0 +1,5 @@
+[tools]
+actionlint = "1.7.12"
+
+[tasks.lint]
+run = "actionlint"
